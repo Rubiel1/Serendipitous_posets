@@ -3,7 +3,7 @@
 <p align="center">
   <img alt="C" src="https://img.shields.io/badge/language-C-blue">
   <img alt="License" src="https://img.shields.io/badge/license-MIT-yellow">
-  <a href="https://arxiv.org/abs/">
+  <a href="https://arxiv.org/abs/2612.29035">
   <img alt="Preprint in arXiv"
        src="https://img.shields.io/badge/Paper-arXiv-blue?style=flat">
 </a>
@@ -135,12 +135,13 @@ The values for n = 17, 23, 49 and 50 are those of Peczarski's Tables 1 and 2 (Ex
 If you use this code, please cite:
 
 ```bibtex
-@misc{serendipitous_posets,
-      title={},
-      author={},
+@misc{dolorescuenca2026serendipitousposetssmallbalance,
+      title={Serendipitous posets with small balance constants}, 
+      author={Eric Dolores-Cuenca and Jose L. Mendoza-Cortes},
       year={2026},
-      eprint={},
+      eprint={2612.29035},
       archivePrefix={arXiv},
-      url={https://arxiv.org/abs/},
+      primaryClass={math.CO},
+      url={https://arxiv.org/abs/2612.29035}, 
 }
 ```
