@@ -135,7 +135,7 @@ The values for n = 17, 23, 49 and 50 are those of Peczarski's Tables 1 and 2 (Ex
 If you use this code, please cite:
 
 ```bibtex
-@misc{dolorescuenca2026serendipitousposetssmallbalance,
+@misc{balance,
       title={Serendipitous posets with small balance constants}, 
       author={Eric Dolores-Cuenca and Jose L. Mendoza-Cortes},
       year={2026},
